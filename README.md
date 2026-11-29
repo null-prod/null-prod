@@ -9,7 +9,7 @@
       my name is gambit ... you can just call me anything
       
       infp so946 9w8 chol-phleg
-         any pronouns
+         any pronouns + xe / xim
      gambit / any of my fictkins' names
      
       !!!! YOURE ONLY ALLOWED TO CALL ME NULL
@@ -21,7 +21,7 @@
   </tr>
 </table>
 <p align="center">
-  <img src="./genderqueer.png" width="150">
+  <img src="./unlabeled.png" width="150">
   &nbsp;
   <img src="./aromantic.png" width="150">
 </p>
