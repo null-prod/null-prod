@@ -8,8 +8,8 @@
 
       my name is gambit ... you can just call me anything
       
-      infp so926 9w8 so/sp chol-phleg
-         any pronouns + xe / xim
+      enfp so927 9w8 so/sp chol-phleg
+         they / any pronouns 
      gambit / any of my fictkins' names
      
       !!!! YOURE ONLY ALLOWED TO CALL ME NULL
