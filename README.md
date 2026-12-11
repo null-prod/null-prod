@@ -23,7 +23,7 @@
   <img src="./aromantic.png" width="150">
 </p>
 <details>
-  <summary>CREDITS</summary>
+  <summary> </summary>
 
   credits to bei_ta2778 on twitter / x (ew who calls it that)
 for the spoke chibi !
