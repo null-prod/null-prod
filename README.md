@@ -8,8 +8,8 @@
 
       my name is gambit ... you can just call me anything
       
-      enfp so927 9w8 so/sp sang-chol FEVL 
-         they / any pronouns 
+      enfp so9
+         they / any (it pref currently)
      gambit / null / any of my fictkins' names
       
       thanks
