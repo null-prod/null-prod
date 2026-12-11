@@ -8,12 +8,9 @@
 
       my name is gambit ... you can just call me anything
       
-      enfp so927 9w8 so/sp chol-phleg
+      enfp so927 9w8 so/sp sang-chol FEVL 
          they / any pronouns 
-     gambit / any of my fictkins' names
-     
-      !!!! YOURE ONLY ALLOWED TO CALL ME NULL
-    IF I CONSIDER YOU A CLOSE FRIEND.
+     gambit / null / any of my fictkins' names
       
       thanks
       I'm not a coder dont kill me if this looks ugly af
