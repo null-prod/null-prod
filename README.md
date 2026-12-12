@@ -10,6 +10,7 @@
       
            enfp so9
          they / any (it/its pref currently)
+                 minor
      gambit / null / any of my fictkins' names
       
       thanks
