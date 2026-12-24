@@ -19,7 +19,7 @@
   </tr>
 </table>
 <p align="center">
-  <img src="./unlabeled.png" width="150">
+  <img src="./agender.png" width="150">
   &nbsp;
   <img src="./aromantic.png" width="150">
 </p>
