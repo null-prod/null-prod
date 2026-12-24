@@ -9,7 +9,7 @@
       my name is gambit ... you can just call me anything
       
            enfj so9
-         they / any (it/its pref currently)
+         it / its (they is ok if close friends)
                  minor
      gambit / null / any of my fictkins' names
       
